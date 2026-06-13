@@ -1,0 +1,56 @@
+root = true
+
+[*]
+indent_style = space
+indent_size = 4
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.cs]
+# .NET naming conventions
+dotnet_naming_rule.types_and_namespaces_rule.import_to_resharper = as_predefined
+dotnet_naming_rule.types_and_namespaces_rule.symbols = types_and_namespaces
+dotnet_naming_rule.types_and_namespaces_rule.style = pascal_case_style
+dotnet_naming_rule.types_and_namespaces_rule.severity = warning
+
+dotnet_naming_symbols.types_and_namespaces.applicable_kinds = class, struct, interface, enum, namespace
+dotnet_naming_symbols.types_and_namespaces.applicable_accessibilities = *
+
+dotnet_naming_style.pascal_case_style.capitalization = pascal_case
+
+# Public members should be PascalCase
+dotnet_naming_rule.public_members_rule.symbols = public_members
+dotnet_naming_rule.public_members_rule.style = pascal_case_style
+dotnet_naming_rule.public_members_rule.severity = warning
+dotnet_naming_symbols.public_members.applicable_kinds = property, method, field, event, delegate
+dotnet_naming_symbols.public_members.applicable_accessibilities = public, internal, protected, protected_internal
+
+# Private fields should be camelCase
+dotnet_naming_rule.private_fields_rule.symbols = private_fields
+dotnet_naming_rule.private_fields_rule.style = camel_case_style
+dotnet_naming_rule.private_fields_rule.severity = suggestion
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+
+dotnet_naming_style.camel_case_style.capitalization = camel_case
+
+# IDE rules
+dotnet_style_readonly_field = true:warning
+
+# CA rules
+dotnet_code_quality.ca1812.include_warnings_as_errors = true
+
+# SA rules
+dotnet_diagnostic.SA0001.severity = none
+dotnet_diagnostic.SA1200.severity = none
+dotnet_diagnostic.SA1309.severity = none
+dotnet_diagnostic.SA1401.severity = none
+dotnet_diagnostic.SA1503.severity = none
+dotnet_diagnostic.SA1516.severity = warning
+dotnet_diagnostic.SA1600.severity = none
+dotnet_diagnostic.SA1633.severity = none
+dotnet_diagnostic.SA1652.severity = none
+
+[*.{csproj,sln,props,xml,json,md}]
+indent_size = 2

@@ -1,0 +1,21 @@
+wizCrawl303 — Key Bindings
+==========================
+
+Movement:
+  Arrow keys / Numpad 1-9   8-directional movement
+  5 / . / s                 Wait a turn
+
+Commands:
+  g     Pick up item
+  d     Drop item
+  q     Quaff potion
+  r     Read scroll
+  e     Equip item
+  u     Unequip item
+  ?     Help screen
+  Q     Quit game
+
+CLI:
+  --seed <num|0xhex>    Deterministic seed
+  --debug               Debug mode
+  --help                Usage info
